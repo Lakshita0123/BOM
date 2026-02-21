@@ -1,0 +1,19 @@
+Ref,Description,Manufacturer,MPN,Qty,Unit,Unit Cost,Footprint,Notes
+U1,ARM Cortex-M4 Microcontroller 1MB Flash,STMicroelectronics,STM32F407VG,1,pcs,8.50,LQFP100,Primary MCU for main control loop
+U2,Dual Operational Amplifier,Texas Instruments,LM358,2,pcs,0.45,DIP8,Signal conditioning
+U3,Linear Voltage Regulator 3.3V 1A,NXP,LM1117-3.3,1,pcs,0.35,SOT223,Power supply regulation
+U4,USB-to-Serial Bridge,Silicon Labs,CP2102,1,pcs,1.20,QFN28,Debug interface
+R1,Resistor 10k 1/4W 1% Tolerance,Vishay,RC0603FR-0710K,100,pcs,0.05,0603,Pull-up resistors
+R2,Resistor 4.7k 1/4W 1% Tolerance,Vishay,RC0603FR-074K7,50,pcs,0.04,0603,Termination resistors
+R3,Resistor 100 ohm 1/4W,Yageo,RC0603JR-07100RL,25,pcs,0.03,0603,Series resistors
+R4,Potentiometer 10k 10-turn,Bourns,3262W-1-103LF,2,pcs,2.50,PC-Pin,Calibration adjust
+C1,Ceramic Capacitor 100nF X7R 16V,Murata,GRM188R61A104KA01L,200,pcs,0.08,0603,Decoupling
+C2,Electrolytic Capacitor 10µF 25V,Panasonic,ECA1JM100I,20,pcs,0.12,5mm Radial,Power supply filtering
+C3,Ceramic Capacitor 1µF 50V,Samsung,CL10B105KB8NNNC,30,pcs,0.05,0603,High-frequency filtering
+L1,Ferrite Inductor 10µH 2A,TDK,SPM4030T-100M,10,pcs,0.25,4x4mm,Power supply inductor
+D1,Schottky Diode 1A 40V,ON Semiconductor,MBRA140,30,pcs,0.08,SOD123,Reverse polarity protection
+D2,LED Red 3mm 20mA,Kingbright,WL-33RD,10,pcs,0.15,T-1,Status indicator
+J1,USB Micro-B Connector,Amphenol,10104110-0001LF,2,pcs,0.45,SMD,USB interface
+J2,3.5mm Audio Jack,Switchcraft,11A,1,pcs,1.50,Through-hole,Audio input
+SW1,Momentary Push Button SPST,Omron,B3F-1000,5,pcs,0.20,Through-hole,Reset switch
+TP1,Test Point Pad,Generic,TP-PAD,10,pcs,0.02,0.5mm Pad,Debug probes
